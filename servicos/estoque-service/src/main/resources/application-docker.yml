@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/${POSTGRES_DB:estoque}
+    username: ${POSTGRES_USER:estoque}
+    password: ${POSTGRES_PASSWORD:change-me}
+  rabbitmq:
+    host: rabbitmq
